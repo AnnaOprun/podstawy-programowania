@@ -611,3 +611,35 @@
 #     bid_rate = f"{rate['bid']:.4f}"  # kurs kupna (Buying Rate)
 #     ask_rate = f"{rate['ask']:.4f}"  # kurs sprzedaży (Selling Rate)
 #     print(f"{effective_date:<14}{bid_rate:<16}{ask_rate}")
+
+# =======================================================================================================================================================
+
+# 1. Słowniki (dict) — pary klucz–wartość
+# Do czego służą: przechowują dane opisane etykietami (kluczami), dzięki czemu odwołujemy się po nazwie, a nie po pozycji.
+# Właściwości: są mutowalne (można dodawać, zmieniać i usuwać wpisy), a wartości mogą być różnego typu (liczby, napisy, wartości logiczne, listy, zagnieżdżone słowniki).
+# Typowe zastosowania: opisywanie obiektów (np. student, osoba, produkt), zliczanie wystąpień (np. słów w tekście) oraz listy słowników jako zbiory rekordów.
+# Na co uważać: odwołanie do nieistniejącego klucza powoduje błąd, dlatego warto sprawdzać istnienie klucza (in) lub korzystać z bezpiecznych metod.
+
+# 2. Zbiory (set) — unikalne elementy
+# Do czego służą: przechowują nieuporządkowaną kolekcję unikalnych wartości i automatycznie usuwają duplikaty.
+# Operacje na zbiorach: część wspólna (&), suma (|), różnica (-), różnica symetryczna (^) oraz sprawdzanie podzbioru (issubset()).
+# Typowe zastosowania: usuwanie duplikatów (np. adresów e-mail), filtrowanie wspólnych elementów, wykrywanie braków oraz sprawdzanie uprawnień.
+# Na co uważać: zbiory nie gwarantują stałej kolejności elementów.
+
+# 3. Stosy — zasada LIFO (Last In, First Out)
+# Zasada działania: ostatni dodany element jest usuwany jako pierwszy (jak stos talerzy).
+# Podstawowe operacje: push (odłożenie na górę), pop (zdjęcie z góry), peek (podgląd góry), sprawdzenie, czy jest pusty.
+# Typowe zastosowania: przycisk „Wstecz” w przeglądarce, sprawdzanie poprawności nawiasów, zamiana liczby dziesiętnej na binarną.
+# Na co uważać: próba zdjęcia elementu z pustego stosu kończy się błędem.
+
+# 4. Kolejki — zasada FIFO (First In, First Out)
+# Zasada działania: pierwszy dodany element jest obsługiwany jako pierwszy (jak kolejka osób lub zadań).
+# Podstawowe operacje: enqueue (dodanie na koniec), dequeue (pobranie z początku), front (podgląd pierwszego elementu), sprawdzenie, czy jest pusta.
+# Typowe zastosowania: kolejka wydruków, obsługa zadań w kolejności zgłoszeń.
+# Na co uważać: nie mylić kolejności FIFO (najpierw dodane, najpierw obsłużone) ze stosem LIFO.
+
+# 5. JSON — ustrukturyzowane dane w plikach tekstowych
+# Do czego służy: zapisuje dane w czytelnym formacie tekstowym (pary klucz–wartość, tablice, napisy, liczby, wartości logiczne).
+# Relacja z Pythonem: obiekty i tablice w JSON naturalnie odpowiadają słownikom i listom w Pythonie.
+# Obsługa w Pythonie: moduł json pozwala wczytywać dane z pliku (json.load()) oraz zapisywać struktury Pythona do pliku (json.dump()).
+# Kluczowy wniosek: Struktura danych to nie tylko „pudełko” na wartości — wybór słownika, zbioru, stosu czy kolejki od razu porządkuje logikę algorytmu i ułatwia czytelny zapis programu.

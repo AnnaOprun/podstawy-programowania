@@ -54,23 +54,23 @@
     # hasło ma długość co najmniej 8 znaków
     # hasło zawiera wyłącznie litery (małe i wielkie), cyfry oraz znak podkreślenia
 
-# import re  # moduł do obsługi wyrażeń regularnych
+import re  # moduł do obsługi wyrażeń regularnych
 
-# username = input("Podaj nazwę użytkownika: ") 
-# password = input("Podaj hasło: ") 
+username = input("Podaj nazwę użytkownika: ") 
+password = input("Podaj hasło: ") 
 
-# # Wzorzec wymaga co najmniej 6 małych liter od początku do końca napisu
-# username_pattern = r"^[a-z]{6,}$"
+# Wzorzec wymaga co najmniej 6 małych liter od początku do końca napisu
+username_pattern = r"^[a-z]{6,}$"
 
-# # Wzorzec wymaga co najmniej 8 znaków z zestawu liter, cyfr i podkreślenia od początku do końca napisu
-# password_pattern = r"^[A-Za-z0-9_]{8,}$"
+# Wzorzec wymaga co najmniej 8 znaków z zestawu liter, cyfr i podkreślenia od początku do końca napisu
+password_pattern = r"^[A-Za-z0-9_]{8,}$"
 
-# # Sprawdzamy, czy wpisane wartości pasują w całości do określonych wzorców
-# username_match = re.match(username_pattern, username)
-# password_match = re.match(password_pattern, password)
+# Sprawdzamy, czy wpisane wartości pasują w całości do określonych wzorców
+username_match = re.match(username_pattern, username)
+password_match = re.match(password_pattern, password)
 
-# # Wypisujemy wynik weryfikacji po polsku w zależności od dopasowania obu wzorców
-# if username_match and password_match:
-#     print("Nazwa użytkownika oraz hasło są poprawne.")
-# else:
-#     print("Nazwa użytkownika lub hasło nie spełnia wymagań.")
+# Wypisujemy wynik weryfikacji po polsku w zależności od dopasowania obu wzorców
+if username_match and password_match:
+    print("Nazwa użytkownika oraz hasło są poprawne.")
+else:
+    print("Nazwa użytkownika lub hasło nie spełnia wymagań.")
