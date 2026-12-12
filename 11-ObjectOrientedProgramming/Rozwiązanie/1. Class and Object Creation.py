@@ -52,20 +52,18 @@
 # Następnie napisz program, który tworzy dwa kwadraty o bokach odpowiednio 4 i 6. Oblicz pola oraz obwody tych kwadratów i wypisz wyniki.
 
 # class Square:
-#     # Konstruktor: przyjmuje długość boku 'a' i zapisuje ją jako atrybut obiektu
-#     def __init__(self, a):
+   
+#     def __init__(self, a): # Konstruktor
 #         self.a = a  # długość boku kwadratu
 
-#     # Metoda obliczająca pole kwadratu: a * a
+#     # metoda obliczająca pole kwadratu: a * a
 #     def area(self):
 #         return self.a * self.a
 
-#     # Nowa metoda obliczająca obwód kwadratu: 4 * a
+#     # metoda obliczająca obwód kwadratu: 4 * a
 #     def perimeter(self):
 #         return 4 * self.a
 
-
-# # Tworzenie dwóch obiektów klasy Square o bokach 4 i 6
 # square1 = Square(4)
 # square2 = Square(6)
 
@@ -100,7 +98,6 @@
 #         print(f"Opłata:  {self.fare} €")
 #         print("============================")
 
-
 # def main():
 #     # Tworzenie pierwszego przejazdu (stawka 2 €/km, dystans 12 km)
 #     ride1 = TaxiRide(2)
@@ -122,10 +119,11 @@
 # Dodaj do klasy metodę display_timeline(self), która wypisuje nazwę użytkownika wraz z listą postów. Ponumeruj elementy listy.
 
 # class SocialMediaProfile:
-#     # Konstruktor: zapisuje nazwę użytkownika i tworzy pustą listę na jego posty
+    
+#     # Konstruktor:
 #     def __init__(self, username):
-#         self.username = username  # nazwa użytkownika
-#         self.posts = []           # lista postów przypisana do konkretnego profilu
+#         self.username = username 
+#         self.posts = []          
 
 #     # Metoda dodająca nowy post do listy i informująca o tym w konsoli
 #     def add_post(self, content):
@@ -136,8 +134,9 @@
 #     def display_timeline(self):
 #         print(f"\n=== Oś czasu użytkownika: {self.username} ===")
        
-#         for index, post in enumerate(self.posts, start=1):  # enumerate(..., start=1) numeruje elementy od 1 (1., 2., 3., ...)
+#         for index, post in enumerate(self.posts, start=1): 
 #             print(f"{index}. {post}")
+    
 
 # def main():
 #     # Tworzenie użytkownika 'johndoe'
@@ -210,7 +209,7 @@
 # if __name__ == "__main__":
 #     main()
 
-# ZADANIE 5________________________________________________________________________________________________________________________________________________________________________
+# ZADANIE 6________________________________________________________________________________________________________________________________________________________________________
 # Wskaż co najmniej 3 stany oraz 3 zachowania swojego smartfona. Następnie dla wymienionych stanów i zachowań utwórz klasę z atrybutami i metodami. 
 # Staraj się używać czasowników w nazwach metod, ponieważ opisują one czynności. Na koniec utwórz obiekt smartfona, wywołaj jego metody i wyświetl właściwości obiektu.
 
