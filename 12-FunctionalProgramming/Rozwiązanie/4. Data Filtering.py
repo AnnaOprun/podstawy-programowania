@@ -1,6 +1,6 @@
 # ZADANIE 1________________________________________________________________________________________________________________________________________________________________________
 # Zapisz listę pracowników w tablicy (liście) napisów. Następnie napisz program, który wyświetla osoby, których nazwiska zaczynają się na literę `'J'`. 
-# Użyj funkcji anonimowych oraz `filter()`. Przykładowy wynik[cite: 12]:
+# Użyj funkcji anonimowych oraz `filter()`.
 
 # employees = [
 #     "SMITH Lucy",
